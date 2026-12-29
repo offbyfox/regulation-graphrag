@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "query": "학칙 제15조가 뭐야?",
+    "expected_type": "direct_article",
+    "category": "직접 조문"
+  },
+  {
+    "id": 2,
+    "query": "제48조 내용 알려줘",
+    "expected_type": "direct_article",
+    "category": "직접 조문"
+  },
+  {
+    "id": 3,
+    "query": "학칙 제70조",
+    "expected_type": "direct_article",
+    "category": "직접 조문"
+  },
+  {
+    "id": 4,
+    "query": "제108조는 무슨 내용인가요?",
+    "expected_type": "direct_article",
+    "category": "직접 조문"
+  },
+  {
+    "id": 5,
+    "query": "학칙 제29조 설명해줘",
+    "expected_type": "direct_article",
+    "category": "직접 조문"
+  },
+  {
+    "id": 6,
+    "query": "휴학 신청은 어떻게 하나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 7,
+    "query": "복학 절차가 궁금합니다",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 8,
+    "query": "전과 신청 방법 알려주세요",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 9,
+    "query": "졸업 신청은 언제 하나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 10,
+    "query": "재입학 절차를 알고 싶어요",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 11,
+    "query": "수강 신청 방법이 어떻게 되나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 12,
+    "query": "학점 포기는 어떻게 하죠?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 13,
+    "query": "학사 경고 받으면 어떻게 해야 하나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 14,
+    "query": "조기 졸업 신청 절차 알려주세요",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 15,
+    "query": "편입학 신청은 어떻게 하나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 16,
+    "query": "장학금 신청 자격이 어떻게 되나요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 17,
+    "query": "휴학 가능 기간은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 18,
+    "query": "졸업 요건이 뭔가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 19,
+    "query": "전과 신청 자격 조건 알려주세요",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 20,
+    "query": "재입학 가능한 경우가 언제인가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 21,
+    "query": "편입학 자격 요건이 어떻게 되나요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 22,
+    "query": "조기 졸업 가능한 조건은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 23,
+    "query": "복수전공 신청 자격이 뭔가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 24,
+    "query": "부전공 이수 요건 알려주세요",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 25,
+    "query": "학점 인정은 어떤 기준인가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 26,
+    "query": "지각 3회면 어떤 처분을 받나요?",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 27,
+    "query": "출석 미달시 어떻게 되나요?",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 28,
+    "query": "학사 경고 기준이 뭔가요?",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 29,
+    "query": "제적 사유가 어떻게 되나요?",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 30,
+    "query": "징계 처분 종류 알려주세요",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 31,
+    "query": "부정행위 적발되면 어떻게 되나요?",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 32,
+    "query": "F학점 받으면 재수강 해야 하나요?",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 33,
+    "query": "도서관 이용 시간이 어떻게 되나요?",
+    "expected_type": "facility",
+    "category": "시설/서비스"
+  },
+  {
+    "id": 34,
+    "query": "학생식당 운영 시간은?",
+    "expected_type": "facility",
+    "category": "시설/서비스"
+  },
+  {
+    "id": 35,
+    "query": "기숙사 신청 방법 알려주세요",
+    "expected_type": "facility",
+    "category": "시설/서비스"
+  },
+  {
+    "id": 36,
+    "query": "휴학하고 복학하려면 학점은 어떻게 되나요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 37,
+    "query": "전과와 복수전공의 차이점이 뭔가요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 38,
+    "query": "조기 졸업하려면 학점과 이수 학기가 어떻게 되나요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 39,
+    "query": "재입학과 편입학의 차이는?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 40,
+    "query": "장학금 받으면서 휴학할 수 있나요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 41,
+    "query": "입학 정원은?",
+    "expected_type": "direct_article",
+    "category": "직접 조문"
+  },
+  {
+    "id": 42,
+    "query": "학기 구성은 어떻게 되나요?",
+    "expected_type": "direct_article",
+    "category": "직접 조문"
+  },
+  {
+    "id": 43,
+    "query": "수업 연한이 몇 년인가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 44,
+    "query": "재학 가능한 최대 연한은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 45,
+    "query": "학점 이수 기준 알려주세요",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 46,
+    "query": "성적 평가 방법이 어떻게 되나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 47,
+    "query": "학점 계산은 어떻게 하나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 48,
+    "query": "재수강 신청 방법은?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 49,
+    "query": "수강 과목 취소 절차 알려주세요",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 50,
+    "query": "계절학기 신청은 어떻게 하나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 51,
+    "query": "전공 변경 가능한가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 52,
+    "query": "복수전공 이수 학점은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 53,
+    "query": "부전공 신청 조건이 뭔가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 54,
+    "query": "연계전공은 어떤 건가요?",
+    "expected_type": "direct_article",
+    "category": "직접 조문"
+  },
+  {
+    "id": 55,
+    "query": "융합전공 이수 방법은?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 56,
+    "query": "전공 포기는 가능한가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 57,
+    "query": "학위 수여 요건이 뭔가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 58,
+    "query": "명예 졸업 기준은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 59,
+    "query": "학사학위 수여 절차 알려주세요",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 60,
+    "query": "자퇴 신청 방법은?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 61,
+    "query": "등록금 환불 기준이 어떻게 되나요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 62,
+    "query": "수업료 납부 기한은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 63,
+    "query": "미등록 제적 기준 알려주세요",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 64,
+    "query": "출석 인정 기준이 뭔가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 65,
+    "query": "결석계 제출 방법은?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 66,
+    "query": "병가는 어떻게 처리되나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 67,
+    "query": "공결 인정 사유 알려주세요",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 68,
+    "query": "추가 시험 응시 가능한가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 69,
+    "query": "학점 이의 신청 절차는?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 70,
+    "query": "성적 정정 신청 방법 알려주세요",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 71,
+    "query": "전적대학 학점 인정 기준은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 72,
+    "query": "교류 학생 학점 인정은 어떻게 되나요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 73,
+    "query": "학생증 발급 방법은?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 74,
+    "query": "증명서 발급은 어떻게 하나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 75,
+    "query": "학적부 열람 신청 절차는?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 76,
+    "query": "휴학 기간은 최대 몇 학기인가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 77,
+    "query": "군 휴학은 재학 연한에 포함되나요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 78,
+    "query": "임신 휴학 기간은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 79,
+    "query": "출산 휴학 가능 기간 알려주세요",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 80,
+    "query": "질병 휴학 증빙 서류는?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 81,
+    "query": "창업 휴학 가능한가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 82,
+    "query": "해외 연수로 휴학 가능한가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 83,
+    "query": "복학 기한이 어떻게 되나요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 84,
+    "query": "복학 신청 기간은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 85,
+    "query": "복학 취소는 가능한가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 86,
+    "query": "전과 가능 시기는 언제인가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 87,
+    "query": "전과 가능 인원 제한이 있나요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 88,
+    "query": "전과 후 학년은 어떻게 되나요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 89,
+    "query": "복수전공과 부전공을 동시에 할 수 있나요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 90,
+    "query": "전공 3개 이수 가능한가요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 91,
+    "query": "학점 포기 신청 기한은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 92,
+    "query": "수강 정원 초과시 어떻게 되나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 93,
+    "query": "수강 정정 기간이 언제인가요?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 94,
+    "query": "한 학기 최대 이수 학점은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 95,
+    "query": "계절학기 이수 학점 상한은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 96,
+    "query": "졸업 논문 제출 기한은?",
+    "expected_type": "qualification",
+    "category": "자격/조건"
+  },
+  {
+    "id": 97,
+    "query": "졸업 종합 시험은 언제 보나요?",
+    "expected_type": "procedure",
+    "category": "절차 문의"
+  },
+  {
+    "id": 98,
+    "query": "학사 경고 3회면 어떻게 되나요?",
+    "expected_type": "sanction",
+    "category": "처분/제재"
+  },
+  {
+    "id": 99,
+    "query": "재입학 후 졸업 요건은 어떻게 되나요?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  },
+  {
+    "id": 100,
+    "query": "편입생 학점 인정과 졸업 요건은?",
+    "expected_type": "complex",
+    "category": "복합 질문"
+  }
+]

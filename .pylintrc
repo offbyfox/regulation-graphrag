@@ -1,0 +1,16 @@
+[MASTER]
+init-hook='import sys; sys.path.append(".")'
+disable=C0111,C0103,W0621,R0913,R0914,R0915
+
+[MESSAGES CONTROL]
+disable=import-error,no-name-in-module
+
+[FORMAT]
+max-line-length=100
+
+[BASIC]
+good-names=i,j,k,ex,Run,_,f,e,q,a,b,c,d,x,y,z
+
+[DESIGN]
+max-args=10
+max-locals=25
